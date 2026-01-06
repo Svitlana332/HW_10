@@ -1,0 +1,42 @@
+    1  pingmeet.google.com
+    2  ping meet.google.com
+    3  git__version
+    4  git --version
+    5  mkdir git
+    6  cd git
+    7  git config --global user.name "Svitlana"
+    8  git config --global user.email "fotinwork24@gmail.com"
+    9  git config --global --list
+   10  cd
+   11  cd git
+   12  git clone https:https://github.com/Svitlana332/HW_10.git
+   13  git clone https://github.com/Svitlana332/HW_10.git
+   14  cd HW_10
+   15  touch text_ignore.txt
+   16  nano .gitignore
+   17  git status
+   18  git add
+   19  git add.
+   20  git add .
+   21  git commit -m
+   22  q
+   23  git commit -m "add gitignore"
+   24  cd HW_10 clear
+   25  clear
+   26  touch main_test.txt
+   27  git add .
+   28  git commit -m "Add main_test file"
+   29  clear
+   30  git checkout -b develop
+   31  touch develop_test.txt
+   32  git add .
+   33  git commit -m "Add develop_test file"
+   34  nano develop_test.txt
+   35  git status
+   36  git add .
+   37  git commit -m "Update develop_test file"
+   38  clear
+   39  git checkout main
+   40  git merge develop
+   41  git log --oneline --graph
+   42  clear
